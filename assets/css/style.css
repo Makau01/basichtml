@@ -1,0 +1,22 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: aliceblue;
+    padding: 30px;
+}
+table{
+    width: 100;
+    border-collapse: collapse;
+    background-color: beige;
+}
+th, td{
+    padding: 11px;
+    border: 2px saddlebrown;
+    text-align: center;
+    color: black;
+}
+th{
+    background-color: bisque;
+}
+tr:hover{
+    background-color:burlywood ;
+}

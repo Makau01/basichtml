@@ -1,0 +1,65 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: rgb(177, 214, 214);
+}
+.header{
+    background-color: skyblue;
+    color: black;
+    text-align: center;
+    padding: 10px;
+}
+.nav   {
+    background-color: rgb(55, 192, 117);
+    text-align: center;
+    padding: 10px;
+}
+.nav a{
+    color: white;
+    text-decoration: none;  
+    margin: 0 15px;
+    font-weight: bold;
+}
+.nav a:hover{
+    text-decoration: underline;
+}
+.Welcome{
+    background-color: white;
+    padding: 20px;
+    margin: 4px;
+    border-radius: 5px;
+    text-align: center;
+}
+.service{
+    background-color: rgb(205, 250, 250);
+    padding: 25px;
+    margin: 10px;
+    border-radius: 5px;
+    text-align:center;
+}
+.card{
+    background-color: antiquewhite;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+.btn{
+    background-color: brown;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 14px;
+    font-size: 20;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.footer{
+    background-color: rgb(71, 84, 85);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.btn:hover{
+    background-color: rgb(174, 179, 177);
+}
